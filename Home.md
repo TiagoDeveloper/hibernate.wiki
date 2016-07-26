@@ -1,6 +1,6 @@
 #Bind parameters
 
-Both named and positional query parameters are supported, the Query API offers several methods to bind arguments. The JPA specification numbers positional parameters from one. Named parameters are identifiers of the form :paramname in the query string. Named parameters should be preferred, they are more robust and easier to read and understand:
+<p>Both named and positional query parameters are supported, the Query API offers several methods to bind arguments. The JPA specification numbers positional parameters from one. Named parameters are identifiers of the form :paramname in the query string. Named parameters should be preferred, they are more robust and easier to read and understand:</p>
 
 `// Named parameter (preferred)`<br>
 `Query q = em.createQuery("select cat from DomesticCat cat where cat.name = :name");`<br>
