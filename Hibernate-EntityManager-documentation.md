@@ -3,6 +3,10 @@
 JP-QL and SQL queries are represented by an instance of javax.persistence.Query. This interface offers methods for parameter binding, result set handling, and for execution of the query. Queries are always created using the current entity manager:
 
 ```
+EntityManagerFactory factory = Persistence.createEntityManagerFactory("hibernate");
+EntityManager em = factory.createEntityManager();
+
+
 List<?> cats = em.createQuery(
     "select cat from Cat as cat where cat.birthdate < ?1")
     .setParameter(1, date, TemporalType.DATE)
